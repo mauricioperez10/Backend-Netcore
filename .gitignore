@@ -1,0 +1,41 @@
+# ==========================================
+# 1. ARCHIVOS DE COMPILACIÓN (BINARIOS)
+# ==========================================
+# Ignora las carpetas donde se genera el código compilado
+[Bb]in/
+[Oo]bj/
+out/
+
+# ==========================================
+# 2. PUBLICACIÓN Y DESPLIEGUE
+# ==========================================
+# Ignora la carpeta donde hiciste la publicación para la Raspberry Pi
+Publicacion Netcore/
+publish/
+*.arm64
+*.x64
+
+# ==========================================
+# 3. CONFIGURACIÓN DEL IDE (Visual Studio / VS Code)
+# ==========================================
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# ==========================================
+# 4. ARCHIVOS SENSIBLES Y LOCALES
+# ==========================================
+# NO subir configuraciones con contraseñas personales o IPs locales
+appsettings.Development.json
+# Nota: appsettings.json SÍ se sube como base, pero sin contraseñas reales
+usersecrets.json
+
+# ==========================================
+# 5. LOGS Y TEMPORALES
+# ==========================================
+*.log
+.DS_Store
+Thumbs.db
